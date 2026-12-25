@@ -827,6 +827,123 @@
       display: inline-block;
     }
 
+    /* ============ COST COMPARISON VISUAL BLOCK ============ */
+    .savings-box {
+      padding: 18px 20px;
+      background: linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 100%);
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .savings-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .savings-head h4 {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .savings-why {
+      font-size: 13px;
+      color: var(--ink-secondary);
+      background: var(--ice-soft);
+      border: 1px solid var(--ice-border);
+      border-radius: 10px;
+      padding: 9px 12px;
+      margin-bottom: 14px;
+    }
+
+    .savings-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+    }
+
+    .sav-card {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 15px;
+      background: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .sav-card.bad {
+      background: #FEF2F2;
+      border-color: #FECACA;
+    }
+
+    .sav-card.best {
+      background: #ECFDF5;
+      border: 2px solid var(--pine);
+    }
+
+    .sav-card.combo {
+      background: #FFF7ED;
+      border-color: #FDBA74;
+    }
+
+    .sav-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      font-size: 13.5px;
+      font-weight: 800;
+    }
+
+    .sav-price {
+      font-size: 22px;
+      font-weight: 850;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .sav-card.bad .sav-price { color: var(--danger); }
+    .sav-card.best .sav-price { color: var(--pine); }
+    .sav-card.combo .sav-price { color: var(--sunset); }
+
+    .sav-route {
+      font-size: 12px;
+      color: var(--ink-secondary);
+      background: rgba(255, 255, 255, 0.78);
+      border-radius: 8px;
+      padding: 6px 8px;
+      line-height: 1.5;
+    }
+
+    .sav-bar-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .sav-bar {
+      flex: 1;
+      height: 7px;
+      background: rgba(15, 23, 42, 0.08);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .sav-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+    }
+
+    .sav-foot {
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+    }
     /* ============ DECISION TREE ============ */
     .decision-grid {
       display: grid;
@@ -1508,9 +1625,9 @@
       </div>
 
       <div class="hero-meta-strip">
-        <div class="hero-meta-item">🏨 长白山西：星程西景区游客中心店（12.30–1.02，可逐晚退）</div>
-        <div class="hero-meta-item">🏨 沈阳：北站中街美仑酒店（1.01–1.03，可逐晚退）</div>
-        <div class="hero-meta-item">🎟️ 已购 1.01 西坡 9:30 + 摩托 11:30</div>
+        <div class="hero-meta-item">🏨 长白山西：星程游客中心店（12.30–1.02，套房可逐晚退）</div>
+        <div class="hero-meta-item">🏨 沈阳：北站中街美仑酒店（1.01–1.03，行政大床可逐晚退）</div>
+        <div class="hero-meta-item">🎟️ 已购 1.01 西坡(白溪检票) 9:30 + 摩托 11:30</div>
       </div>
     </div>
   </header>
@@ -1557,30 +1674,30 @@
         </div>
 
         <div class="alert-card sunset">
-          <div class="alert-title">🚄 二道白河 ➔ 长白山西末班高铁 19:32</div>
+          <div class="alert-title">🚄 12.31 二道白河 ➔ 长白山西末班车 18:48！</div>
           <div class="alert-body">
-            两站高铁仅 <strong>19 分钟（¥13–20）</strong>，但回程末班车 <strong>G8160 为 19:32 发车</strong>（19:51 抵长白山西）。去二道白河逛恩都里/吃烤肉务必盯表，错过只能打车回松江河（约 1.5h、¥150–200）。
+            12.31 晚长白山站回长白山西站末班高铁为 <strong>18:48 的 T8158/G8158</strong>（车程约 19 分钟）。<strong>赶末班高铁就看不了恩都里 18:58 烟花秀</strong>！务必 14:00 离开雪岭、18:10 出发去车站；若想留下来看烟花跨年，则直接改打车/拼车回松江河（约 1.5h、¥150–200）。
           </div>
         </div>
 
         <div class="alert-card gold">
-          <div class="alert-title">🏍️ 落日飞车卡点 &amp; 11:30 摩托票核实</div>
+          <div class="alert-title">🚌 1.01 门票是「白溪检票口」· 别走错池西门！</div>
           <div class="alert-body">
-            西坡大门票<strong>“可晚不能早”</strong>，但冬季池西集散中心<strong>约 12:30 停止检票</strong>！务必提前电询景区（400-000-6789）确认 <strong>11:30–12:30 雪地摩托票能否晚进</strong>：允许则 11:30 入园追 15:45 落日飞车；严格卡死则 09:30 按点进山保天池。
+            你买到的 1.01 西坡门票（¥198）需从<strong>白溪检票口</strong>入园，不在星程酒店楼下的池西门！从星程酒店去白溪约 <strong>15–20 分钟车程</strong>：可在官方小程序/集散中心买<strong>约 ¥10/人接驳大巴</strong>，或直接打车（¥25–40/车更省心）。同时务必提前电询景区（400-000-6789）确认 <strong>11:30 摩托票能否晚进追落日</strong>！
           </div>
         </div>
 
         <div class="alert-card pine">
           <div class="alert-title">🏛️ 沈阳故宫 / 大帅府 15:45 就止检！</div>
           <div class="alert-body">
-            冬季沈阳故宫 <strong>15:45 停入（16:30 闭馆）</strong>、大帅府 <strong>16:00 停入</strong>。1.02 若上午去滑雪，下午极易赶不上故宫！强推<strong>“白天逛故宫+帅府+鸡架 → 17:00 滑夜场（人少便宜）”</strong>。
+            冬季沈阳故宫（¥50）<strong>15:45 停入（16:30 闭馆）</strong>、大帅府（¥50）<strong>16:00 停入</strong>。1.02 若上午去滑雪，下午极易赶不上故宫！强推<strong>“白天逛故宫+帅府+鸡架 → 17:00 滑夜场（人少便宜）”</strong>。
           </div>
         </div>
 
         <div class="alert-card">
-          <div class="alert-title">🎫 12.30 G139 候补技巧 &amp; 12.31 黄牛避坑</div>
+          <div class="alert-title">🎫 12.30 G139 候补差价 &amp; 备选 9:27 车次</div>
           <div class="alert-body">
-            12306 立刻加候补 <strong>沈阳北→长白山</strong>（买长乘短仅多 ¥15–20，终点票额多很多，提前一站下车！）。12.31 别提前高价找黄牛，长白山<strong>强实名刷脸</strong>，大风预警后官方小程序常放大量退票。
+            12306 候补 <strong>G139 买长乘短到终点长白山</strong>，单人票价从 <strong>¥204 增至 ¥241</strong>（每人多 ¥37，提前一站下车）。若仍候补不到，<strong>不坐夜班绿皮</strong>：改住沈阳 1 晚，12.31 常态坐 <strong>09:27 的 T8135/G8135</strong> 从容出发（仅当天池大概率开且有票时才早起坐 06:32）。
           </div>
         </div>
       </div>
@@ -1589,27 +1706,25 @@
       <div class="booking-grid tabular">
         <div class="booking-card">
           <div class="booking-top">
-            <div class="booking-name">🏨 星程酒店（长白山西景区游客中心店）</div>
-            <span class="badge badge-pine">已订 · 逐晚可退</span>
+            <div class="booking-name">🏨 星程长白山西景区游客中心酒店（套房）</div>
+            <span class="badge badge-pine">已订 · 安心订贵即赔</span>
           </div>
           <div class="booking-meta">
-            <span>📅 12.30 入住 – 1.02 退房（含 12.30 / 12.31 / 1.01 三晚）</span>
-            <span>📍 池西区天池大路与锦江大街交汇处 · <strong>步行 5–10 分钟到池西集散中心</strong></span>
-            <span>🚕 距长白山西站车程 10–15 分钟（出发前问前台有无免费接站）</span>
-            <span style="color:var(--sunset); font-weight:650;">⚠️ 1.01 晚与沈阳酒店重叠：若 1.01 晚回沈阳，务必在免费截止前退掉 1.01 晚！</span>
+            <span>📅 12.30晚 <strong>¥249.45</strong> · 12.31晚 <strong>¥343.29</strong> · 1.01晚 <strong>¥484.05</strong></span>
+            <span>📍 池西区游客中心旁 · 距长白山西站 10–15 分钟 · 距<strong>白溪检票口</strong> 15–20 分钟</span>
+            <span style="color:var(--sunset); font-weight:650;">⚠️ 1.01 晚 ¥484.05 为重叠保底夜：若 1.01 晚回沈阳，及时取消这晚立省 ¥484！</span>
           </div>
         </div>
 
         <div class="booking-card">
           <div class="booking-top">
-            <div class="booking-name">🏨 沈阳北站中街美仑酒店</div>
-            <span class="badge badge-pine">已订 · 逐晚可退</span>
+            <div class="booking-name">🏨 沈阳北站中街美仑酒店（行政大床房）</div>
+            <span class="badge badge-pine">已订 · 安心订贵即赔</span>
           </div>
           <div class="booking-meta">
-            <span>📅 1.01 入住 – 1.03 退房（含 1.01 / 1.02 两晚）</span>
-            <span>📍 沈河区友好街 3 号 · <strong>出沈阳北站南广场步行 5 分钟即达</strong></span>
-            <span>🚇 楼下地铁 2 号线直达桃仙机场；打车去故宫/中街仅 15 分钟</span>
-            <span style="color:var(--danger); font-weight:650;">🍳 自助早餐 06:30–10:00（5层）；若留长白山 1.02 再战天池，及时退 1.01 晚！</span>
+            <span>📅 1.01晚 <strong>¥413.67</strong> · 1.02晚 <strong>¥366.75</strong>（两晚合计 ¥780.42）</span>
+            <span>📍 友好街 3 号 · <strong>出沈阳北站南广场步行 5 分钟即达</strong> · 楼下地铁2号线直达机场</span>
+            <span style="color:var(--danger); font-weight:650;">🍳 自助早餐 06:30–10:00（5层）；若留长白山 1.02 再战天池，及时退 1.01 晚 ¥413.67！</span>
           </div>
         </div>
 
@@ -1619,10 +1734,10 @@
             <span class="badge badge-gold">重点盯梢</span>
           </div>
           <div class="booking-meta">
-            <span>✅ <strong>1.01 西坡大门票</strong>：09:30–10:00（未检票遇关闭可全退）</span>
-            <span>✅ <strong>1.01 雪地摩托观光票</strong>：11:30–12:30（天池关闭则同步停运可退）</span>
-            <span>⏳ <strong>12.30 高铁 G139</strong>（17:27 沈阳北→长白山西）：候补中</span>
-            <span>⏳ <strong>1.01 晚回沈阳高铁</strong>：建议尽早锁 G8158(19:01) 或 G8160(19:53)</span>
+            <span>✅ <strong>1.01 西坡景区票</strong>：09:30–10:00（<strong>¥198/人 · 白溪检票口</strong>，需另乘约¥10大巴或打车赴白溪）</span>
+            <span>✅ <strong>1.01 雪地摩托观光票</strong>：11:30–12:30（<strong>¥218/人</strong>，天池关闭则同步停运可退）</span>
+            <span>⏳ <strong>12.30 G139</strong>（17:27）：沈阳北→西站 ¥204 / 买长乘短到北站 ¥241（候补中）</span>
+            <span>⏳ <strong>12.31 回西末班车</strong>：锁定 <strong>18:48 T8158/G8158</strong>（长白山→长白山西）</span>
           </div>
         </div>
       </div>
@@ -1642,14 +1757,14 @@
       <div class="map-card">
         <div class="map-toolbar">
           <div class="map-title-group">
-            <h3>🏔️ 地图一：长白山全域真实地图（西坡 · 露水河 · 二道白河 · 仙峰雪岭）</h3>
+            <h3>🏔️ 地图一：长白山全域真实地图（西坡 · 白溪检票口 · 二道白河 · 仙峰雪岭）</h3>
             <p>可自由缩放看清公路/高铁走向与天池火山口位置，点击方案按钮自动聚焦路线</p>
           </div>
           <div class="route-tabs" id="cbsRouteTabs">
             <button class="route-tab active" data-route="all">全景总览</button>
-            <button class="route-tab pine-tab" data-route="plan1">方案1 · 高铁+雪岭(¥375)</button>
-            <button class="route-tab sunset-tab" data-route="plan2">方案2 · 漂流+雪岭+二道白河(¥500)</button>
-            <button class="route-tab" data-route="west">1.01 西坡天池 &amp; 落日飞车</button>
+            <button class="route-tab pine-tab" data-route="plan1">方案1 · 高铁+北站包车</button>
+            <button class="route-tab sunset-tab" data-route="plan2">方案2 · 漂流+雪岭+二道白河</button>
+            <button class="route-tab" data-route="west">1.01 白溪检票 &amp; 落日飞车</button>
           </div>
         </div>
 
@@ -1670,18 +1785,64 @@
         <div class="map-chips" id="cbsMapChips" aria-label="长白山点位快选">
           <button class="map-chip active" data-map="cbs" data-id="cbs_hotel">🏨 星程酒店</button>
           <button class="map-chip" data-map="cbs" data-id="cbs_west_station">🚄 长白山西站</button>
+          <button class="map-chip" data-map="cbs" data-id="cbs_baixi">🚌 白溪检票口(1.01入口)</button>
           <button class="map-chip" data-map="cbs" data-id="cbs_tianchi">🌋 西坡天池/落日飞车</button>
           <button class="map-chip" data-map="cbs" data-id="cbs_west_raft">🛶 西坡漂流/万达</button>
           <button class="map-chip" data-map="cbs" data-id="cbs_lushuihe">🌲 露水河漂流</button>
-          <button class="map-chip" data-map="cbs" data-id="cbs_north">🏮 二道白河/恩都里</button>
+          <button class="map-chip" data-map="cbs" data-id="cbs_north">🏮 二道白河/北站</button>
           <button class="map-chip" data-map="cbs" data-id="cbs_xueling">🦌 仙峰雪岭</button>
         </div>
 
+        <!-- Visual Why-HSR-Saves-Money Explainer -->
+        <div class="savings-box tabular">
+          <div class="savings-head">
+            <h4>💡 一眼秒懂：去雪岭怎么组合最划算？（对比 2 人交通总账与坐车时长）</h4>
+            <span class="badge badge-pine">看完地图再看这三张账单</span>
+          </div>
+          <div class="savings-why">
+            <strong>核心地理原因看上面地图就懂：</strong><strong>仙峰雪岭</strong>在最东边（紧邻二道白河，开车 70km / 1.5h），而你住的<strong>长白山西（星程酒店）</strong>在最西边！直接从西坡包车往返雪岭，车子得绕过半座长白山，<strong>单程 140km+（往返坐车近 5 小时）</strong>，油费+司机耗时翻倍所以要 <strong>¥600–650</strong>；把西↔北这段公路换成 <strong>19 分钟高铁</strong>，既省钱又少坐 1.5 小时盘山雪路！
+          </div>
+          <div class="savings-cards">
+            <div class="sav-card bad">
+              <div class="sav-top"><span>❌ 传统走法：西坡直接包车往返</span><span class="badge badge-danger">最贵最累</span></div>
+              <div class="sav-price">约 ¥600 – ¥650</div>
+              <div class="sav-route">星程 🚗(2.5h) → 雪岭 🚗(2.5h) → 星程</div>
+              <div class="sav-bar-wrap">
+                <span>车程 5.0h</span>
+                <div class="sav-bar"><div class="sav-bar-fill" style="width:100%; background:#DC2626;"></div></div>
+              </div>
+              <div class="sav-foot">全程纯盘山冰雪路，花费最高，还顺逛不到二道白河云顶天宫夜景。</div>
+            </div>
+
+            <div class="sav-card best">
+              <div class="sav-top"><span>✅ 方案1：高铁 + 二道白河包车</span><span class="badge badge-pine">省 ¥200–270</span></div>
+              <div class="sav-price">约 ¥380 – ¥450</div>
+              <div class="sav-route">西站 🚄(19分) → 北站 🚗(1.5h) → 雪岭 🚗(1.5h) → 北站逛吃 🚄(18:48末班) → 西站</div>
+              <div class="sav-bar-wrap">
+                <span>总程 3.6h</span>
+                <div class="sav-bar"><div class="sav-bar-fill" style="width:70%; background:#176B58;"></div></div>
+              </div>
+              <div class="sav-foot"><strong>算账：</strong>北站包车往返 <strong>¥300</strong> + 2人往返高铁 <strong>¥80–148</strong>，省钱又省力还白赚二道白河逛吃！</div>
+            </div>
+
+            <div class="sav-card combo">
+              <div class="sav-top"><span>🔥 方案2：西坡漂流+雪岭+北站高铁返</span><span class="badge badge-sunset">全能不绕路</span></div>
+              <div class="sav-price">约 ¥490 – ¥620</div>
+              <div class="sav-route">星程 🚗→ 西坡漂流 🚗→ 雪岭 🚗→ 二道白河(结束包车) 🚄(18:48末班) → 西站</div>
+              <div class="sav-bar-wrap">
+                <span>含漂流 4.2h</span>
+                <div class="sav-bar"><div class="sav-bar-fill" style="width:84%; background:#D9532F;"></div></div>
+              </div>
+              <div class="sav-foot"><strong>算账：</strong>单程包车（司机免空驶回西坡）<strong>¥450–550</strong> + 2人单程高铁 <strong>¥40–74</strong>，玩漂流的最优顺路解！</div>
+            </div>
+          </div>
+        </div>
+
         <div class="map-legend">
-          <span class="legend-item"><span class="legend-line" style="background:#1B5EAB;"></span>沈白高铁（19分钟互通）</span>
-          <span class="legend-item"><span class="legend-line" style="background:#176B58;"></span>方案1（二道白河往返雪岭）</span>
+          <span class="legend-item"><span class="legend-line" style="background:#1B5EAB;"></span>沈白高铁（19分钟互通 · 12.31末班18:48）</span>
+          <span class="legend-item"><span class="legend-line" style="background:#176B58;"></span>方案1（二道白河往返雪岭 ¥300）</span>
           <span class="legend-item"><span class="legend-line" style="background:#D9532F;"></span>方案2（西坡→漂流→雪岭→北镇）</span>
-          <span class="legend-item"><span class="legend-line" style="background:#EA580C;"></span>西坡登顶雪地摩托线</span>
+          <span class="legend-item"><span class="legend-line" style="background:#EA580C;"></span>1.01 星程→白溪检票口→西坡天池</span>
         </div>
       </div>
 
@@ -1753,7 +1914,7 @@
           </div>
           <div class="branch alt">
             <span class="branch-label" style="color:var(--sunset);">🔀 候补失败 或 航班延误赶不上 17:27</span>
-            果断切<strong>【交通预案A】</strong>：取消星程 12.30 晚，加订沈阳美仑 12.30 晚，当晚先玩沈阳老北市+西塔烤肉；12.31 坐头班 <strong>G8151 (06:32→08:12/08:32)</strong> 直奔长白山！
+            果断切<strong>【交通预案】</strong>：取消星程 12.30 晚（省 ¥249.45），加订沈阳美仑 12.30 晚，当晚先玩沈阳老北市+西塔烤肉；12.31 睡饱坐 <strong>09:27 T8135/G8135</strong> 从容赴长白山（仅当天池大概率开且买到票时，才早起坐 06:32 G8151）！
           </div>
         </div>
 
@@ -1810,16 +1971,15 @@
 
         <div class="scenario-bar" data-day="d1">
           <span class="scenario-bar-label">切换方案：</span>
-          <button class="scenario-btn active" data-target="d1-main">主力：17:27 G139 成功</button>
-          <button class="scenario-btn" data-target="d1-planA">预案A：改住沈阳 + 次日头班高铁（强推）</button>
-          <button class="scenario-btn" data-target="d1-planB">预案B：卧铺夜车直达松江河</button>
+          <button class="scenario-btn active" data-target="d1-main">主力：17:27 G139 候补成功</button>
+          <button class="scenario-btn" data-target="d1-planA">预案：改住沈阳 1 晚 + 12.31 坐 09:27 T8135（不坐绿皮！）</button>
         </div>
 
         <!-- Day 1 Main -->
         <div class="scenario-panel active" id="d1-main">
           <div class="scenario-banner ice">
             <span>💡</span>
-            <div><strong>抢票提醒：</strong>12306 候补 <code>G139</code> 时务必加上 <strong>沈阳北 ➔ 长白山</strong>（买长乘短仅多 ¥15–20，提前一站长白山西下车完全合规），或查同车分段换座 <code>沈阳北→通化 + 通化→长白山西</code>。16:10 的 G3551 基本赶不上，直接放弃。</div>
+            <div><strong>候补差价核对：</strong><code>G139</code> 正常买到长白山西单人 <strong>¥204</strong>；若加选买长乘短到终点 <strong>长白山站</strong>，单人票价升至 <strong>¥241</strong>（每人多 ¥37，两人多 ¥74，提前一站长白山西下车即可）。16:10 的 G3551 基本赶不上，直接放弃。</div>
           </div>
           <div class="timeline tabular">
             <div class="tl-item">
@@ -1855,8 +2015,8 @@
               <div class="tl-time">17:27 – 19:06</div>
               <div class="tl-axis"><div class="tl-dot"></div><div class="tl-line"></div></div>
               <div class="tl-content highlight">
-                <div class="tl-title">高铁 G139：沈阳北 ➔ 长白山西 <span class="badge badge-ice">历时 1h39m</span></div>
-                <div class="tl-desc">中途经停抚顺、通化，19:06 稳稳落地长白山西站。出站坐星程酒店接站车（提前电联）或打车 10–15 分钟入住<strong>星程酒店（长白山西景区游客中心店）</strong>。</div>
+                <div class="tl-title">高铁 G139：沈阳北 ➔ 长白山西 <span class="badge badge-ice">历时 1h39m · ¥204/¥241</span></div>
+                <div class="tl-desc">中途经停抚顺、通化，19:06 稳稳落地长白山西站。出站坐星程酒店接站车（提前电联）或打车 10–15 分钟入住<strong>星程长白山西景区游客中心酒店（12.30晚 ¥249.45）</strong>。</div>
               </div>
             </div>
             <div class="tl-item">
@@ -1874,15 +2034,15 @@
         <div class="scenario-panel" id="d1-planA">
           <div class="scenario-banner pine">
             <span>🌟</span>
-            <div><strong>为什么强烈推荐此预案？</strong>你们 12.31 本来就没买到西坡门票，如果 12.30 候补不到 G139 或航班延误，不如优雅住沈阳北站美仑酒店（退星程 12.30 晚），当晚先把沈阳夜市烤肉吃了，次日坐 06:32 头班高铁补觉直达长白山，<strong>反而比连轴转更轻松</strong>！</div>
+            <div><strong>明确排除夜班绿皮，舒适度优先！</strong>若 12.30 候补不到 G139，优雅改住沈阳美仑 1 晚（退星程 12.30 晚省 ¥249.45），当晚顺路把老北市+西塔烤肉玩掉；次日按天池天气二选一：<strong>常态坐 09:27 T8135/G8135 睡饱出发</strong>，仅当天池大概率开放且已买到票时，才早起冲 06:32 G8151！</div>
           </div>
           <div class="timeline tabular">
             <div class="tl-item">
               <div class="tl-time">15:30 – 16:30</div>
               <div class="tl-axis"><div class="tl-dot"></div><div class="tl-line"></div></div>
               <div class="tl-content">
-                <div class="tl-title">机场乘地铁 2 号线直达沈阳北站 · 入住美仑酒店</div>
-                <div class="tl-desc">提前取消星程 12.30 晚（注意免费取消截止点），加订<strong>沈阳北站中街美仑酒店</strong> 12.30 晚，出地铁步行 5 分钟放行李换厚衣服。</div>
+                <div class="tl-title">机场乘地铁 2 号线直达沈阳北站 · 加订美仑 12.30 晚</div>
+                <div class="tl-desc">在免费截止前取消星程 12.30 晚（¥249.45），加订<strong>沈阳北站中街美仑酒店</strong> 12.30 晚，出地铁步行 5 分钟放行李换厚衣服。</div>
               </div>
             </div>
             <div class="tl-item">
@@ -1890,37 +2050,19 @@
               <div class="tl-axis"><div class="tl-dot sunset"></div><div class="tl-line"></div></div>
               <div class="tl-content highlight">
                 <div class="tl-title">提前把沈阳夜生活玩掉：老北市《凤舞九天》+ 西塔泥炉烤肉</div>
-                <div class="tl-desc">18:30 或 20:00 看老北市凤凰飞天演出（免费），步行 5 分钟去隔壁<strong>西塔街</strong>吃顿地道泥炉烤肉（西塔老太太 / 千里马 / 韩阳王），顺便减轻 1.02 行程压力！</div>
+                <div class="tl-desc">18:30 或 20:00 看老北市凤凰飞天演出（免费），步行 5 分钟去隔壁<strong>西塔街</strong>吃顿地道泥炉烤肉（西塔老太太 / 千里马 / 韩阳王），顺便极大减轻 1.02 行程压力！</div>
               </div>
             </div>
             <div class="tl-item">
-              <div class="tl-time">次日 06:32</div>
+              <div class="tl-time">12.31 09:27</div>
               <div class="tl-axis"><div class="tl-dot pine"></div><div class="tl-line"></div></div>
-              <div class="tl-content">
-                <div class="tl-title">12.31 早乘头班高铁 G8151 赴长白山 <span class="badge badge-pine">06:32→08:12/08:32</span></div>
-                <div class="tl-desc">美仑酒店步行 5 分钟进北站！如果 12.31 走方案1 去雪岭，甚至直接买到 <strong>长白山站（08:32到）</strong>，行李放包车后备箱，玩完雪岭和二道白河再坐 19:32 高铁回长白山西入住星程酒店，丝滑到极致！</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Day 1 Plan B -->
-        <div class="scenario-panel" id="d1-planB">
-          <div class="scenario-banner gold">
-            <span>🚂</span>
-            <div><strong>仅适合精力充沛且坚持 12.31 早上 7 点漂流的情况：</strong>卧铺车程 10.5–11 小时，睡眠质量不如酒店，但省一晚房费且刚好清晨 6 点落地松江河。</div>
-          </div>
-          <div class="timeline tabular">
-            <div class="tl-item">
-              <div class="tl-time">18:39 / 19:41</div>
-              <div class="tl-axis"><div class="tl-dot"></div><div class="tl-line"></div></div>
-              <div class="tl-content">
-                <div class="tl-title">普速夜卧 K7377 或 K7511 <span class="badge badge-danger">注意在“沈阳站”发车！</span></div>
+              <div class="tl-content highlight">
+                <div class="tl-title">常态首选：09:27 乘 T8135/G8135 赴长白山 <span class="badge badge-pine">睡饱吃早餐从容出发</span></div>
                 <div class="tl-desc">
                   <ul>
-                    <li><strong>K7377</strong>：约 18:39 沈阳站发 ➔ 次日 05:40 抵松江河站</li>
-                    <li><strong>K7511</strong>：约 19:41 沈阳站发 ➔ 次日 06:20 抵松江河站</li>
-                    <li>软卧约 ¥210/人、硬卧约 ¥140/人（尽量买软卧更舒适）。务必看清票面车站，别跑错去沈阳北站！</li>
+                    <li>在美仑 5 楼舒舒服服吃完自助早餐，步行 5 分钟进沈阳北站坐 <strong>09:27 T8135/G8135</strong>（约 11:10 抵西站 / 11:30 抵长白山站）。</li>
+                    <li><strong>若下午仍要去雪岭（注意卡点！）</strong>：建议直接买到<strong>长白山站</strong>，出站行李放包车后备箱直奔雪岭（约 13:00 入园，15:00 止检前玩 2.5–3 小时），15:40 返回二道白河逛恩都里吃烤肉，再坐 <strong>18:48 末班 T8158/G8158</strong> 回长白山西入住星程！</li>
+                    <li><strong>仅当 12.31 天池极大概率开放且抢到了西坡票时</strong>：才改坐 <strong>06:32 G8151</strong>（08:12 抵西站）赶早场冲天池！</li>
                   </ul>
                 </div>
               </div>
@@ -1944,23 +2086,23 @@
 
         <div class="scenario-bar" data-day="d2">
           <span class="scenario-bar-label">切换路线与漂流组合：</span>
-          <button class="scenario-btn active" data-target="d2-opt1">方案1：不漂流 · 极省钱舒适 (¥375)</button>
-          <button class="scenario-btn" data-target="d2-opt2">方案2：西坡漂流+雪岭+二道白河 (¥500)</button>
-          <button class="scenario-btn" data-target="d2-opt3">方案3：西坡漂流+高铁+北坡包车 (¥420)</button>
+          <button class="scenario-btn active" data-target="d2-opt1">方案1：不漂流 · 高铁+北站包车 (¥380–450)</button>
+          <button class="scenario-btn" data-target="d2-opt2">方案2：西坡漂流+雪岭+二道白河 (¥490–620)</button>
+          <button class="scenario-btn" data-target="d2-opt3">方案3：西坡漂流+高铁+北站包车 (¥430–500)</button>
         </div>
 
         <!-- Day 2 Option 1 -->
         <div class="scenario-panel active" id="d2-opt1">
           <div class="scenario-banner pine">
             <span>🏆</span>
-            <div><strong>最推荐方案（比西坡直包省近 ¥300！）：</strong>雾凇漂流需凌晨 6 点起床且零下二十多度很看天气（易堵船），如果女朋友比较怕冷，果断舍弃漂流，睡饱坐 19 分钟高铁去二道白河包车玩雪岭（雪岭本身就有震撼的雪松雾凇！），舒适度直接翻倍。</div>
+            <div><strong>最推荐方案（比西坡直包省 ¥200–270！）：</strong>雾凇漂流需凌晨 6 点起床且零下二十多度很看天气（易堵船），如果不想受冻早起，直接睡饱坐 19 分钟高铁去二道白河包车（¥300 往返）玩雪岭，舒适度直接翻倍！⚠️ <strong>12.31 晚回西站末班车是 18:48（T8158/G8158）</strong>，已帮你们倒推好精准时间！</div>
           </div>
           <div class="timeline tabular">
             <div class="tl-item">
               <div class="tl-time">07:47 – 08:07</div>
               <div class="tl-axis"><div class="tl-dot"></div><div class="tl-line"></div></div>
               <div class="tl-content">
-                <div class="tl-title">高铁：长白山西站 ➔ 长白山站（二道白河） <span class="badge badge-ice">19分钟 · ¥13-20</span></div>
+                <div class="tl-title">高铁：长白山西站 ➔ 长白山站（二道白河） <span class="badge badge-ice">19分钟 · ¥20–37/人</span></div>
                 <div class="tl-desc">07:15 酒店吃完早饭打车 12 分钟到长白山西站（具体首班车次以 12306 当天为准）。提前约好二道白河包车师傅在出站口接人。</div>
               </div>
             </div>
@@ -1973,7 +2115,7 @@
               </div>
             </div>
             <div class="tl-item">
-              <div class="tl-time">10:00 – 14:15</div>
+              <div class="tl-time">10:00 – 14:00</div>
               <div class="tl-axis"><div class="tl-dot sunset"></div><div class="tl-line"></div></div>
               <div class="tl-content highlight">
                 <div class="tl-title">仙峰雪岭保姆级玩法：摩托上山 + 徒步/爬犁下山</div>
@@ -1981,33 +2123,33 @@
                   <ul>
                     <li><strong>门票</strong>：约 ¥88–120；雪地摩托上山约 ¥150–188/人；马拉爬犁下山约 ¥100–120/人；驯鹿苔藓 ¥30/盆。</li>
                     <li><strong>最省力顺序</strong>：坐雪地摩托直达山顶 <strong>C点驯鹿园&amp;观景台</strong>（喂温顺驯鹿、拍茫茫雪海）➔ 一路轻松下坡逛 <strong>B点圣诞树广场</strong>（连片厚雪松林）➔ <strong>A点粉色木屋/森林小酒馆</strong>（吃热烤肠泡面暖手）。</li>
-                    <li><strong>卡点</strong>：15:00 止检、16:00 闭园，建议 14:15–14:30 准时下山返程。</li>
+                    <li><strong>下山死线</strong>：为了赶 18:48 末班高铁且在二道白河吃逛从容，务必 <strong>14:00 准时离开雪岭返程</strong>！</li>
                   </ul>
                 </div>
               </div>
             </div>
             <div class="tl-item">
-              <div class="tl-time">16:00 – 18:55</div>
+              <div class="tl-time">15:30 – 18:10</div>
               <div class="tl-axis"><div class="tl-dot sunset"></div><div class="tl-line"></div></div>
               <div class="tl-content highlight">
-                <div class="tl-title">二道白河镇跨年蓝调夜景：恩都里“云顶天宫”+ 延边美食</div>
+                <div class="tl-title">二道白河跨年蓝调夜景：恩都里“云顶天宫”+ 延边烤肉</div>
                 <div class="tl-desc">
                   <ul>
-                    <li><strong>16:00 刚好是蓝调亮灯时刻！</strong>让师傅直接把你们放<strong>恩都里休闲街区</strong>（免费看巨型《盗墓笔记》<strong>云顶天宫 &amp; 青铜门雪雕</strong>灯光秀 + 逛云顶市集）。</li>
-                    <li><strong>17:15 跨年晚餐</strong>：吃正宗<strong>延边朝鲜族烤肉</strong>（岩石烧烤/炉福宫等）或参鸡汤、锅包肉、雪衣豆沙。</li>
+                    <li><strong>15:30 – 16:40</strong>：让师傅直接放你们在<strong>恩都里休闲街区</strong>，先拍白雪再刚好蹲到 <strong>16:00 蓝调亮灯</strong>，免费打卡巨型《盗墓笔记》<strong>云顶天宫 &amp; 青铜门雪雕</strong> + 云顶市集！</li>
+                    <li><strong>16:40 – 18:05</strong>：吃一顿热乎乎的<strong>延边朝鲜族烤肉</strong>（岩石烧烤/炉福宫等）或参鸡汤、锅包肉、雪衣豆沙（17点前开吃刚好不用排大队！）。</li>
                   </ul>
                 </div>
               </div>
             </div>
             <div class="tl-item">
-              <div class="tl-time">18:58 / 19:32</div>
+              <div class="tl-time">18:15 / 18:48</div>
               <div class="tl-axis"><div class="tl-dot danger"></div><div class="tl-line"></div></div>
               <div class="tl-content">
-                <div class="tl-title">跨年烟花秀 vs 末班高铁 G8160（二选一） <span class="badge badge-danger">末班 19:32！</span></div>
+                <div class="tl-title">末班高铁 T8158/G8158（18:48发） vs 留看 18:58 烟花（二选一） <span class="badge badge-danger">18:48 末班！</span></div>
                 <div class="tl-desc">
                   <ul>
-                    <li><strong>稳妥赶高铁</strong>：恩都里日常 18:58 放烟花，若要赶 <strong>19:32 末班高铁 G8160（19:51 回西站）</strong>，务必 19:05 前从外围上车直奔长白山站（10–15 分钟车程），或 18:50 提前去车站。</li>
-                    <li><strong>沉浸跨年</strong>：若想完整看完跨年烟花并逛逛雪绒花乐园，可放弃末班高铁，20:30 后打车/约顺风车回松江河（约 1.5h、¥150–200）。</li>
+                    <li><strong>稳坐末班高铁（省钱省时）</strong>：18:10 结账打车 12 分钟抵长白山站，乘 <strong>18:48 T8158/G8158</strong> 约 19:07 回到长白山西站。<em>注：赶这趟车会错过 18:58 烟花。</em></li>
+                    <li><strong>想看 18:58 跨年烟花秀</strong>：干脆放弃 18:48 高铁，看完烟花再慢悠悠逛雪绒花/夜市，20:00 后打车或约顺风车回松江河（约 1.5h、¥150–200）。</li>
                   </ul>
                 </div>
               </div>
@@ -2019,14 +2161,14 @@
         <div class="scenario-panel" id="d2-opt2">
           <div class="scenario-banner sunset">
             <span>🛶</span>
-            <div><strong>你的绝妙构想落地版（全能不走回头路！）：</strong>西坡漂流就在星程酒店旁边 15–30 分钟车程，一早漂完直接包车去雪岭、终点设在二道白河结束包车（师傅无需放空回西坡，谈价约 <strong>¥450–550</strong>），逛吃二道白河再坐 19:32 高铁（¥13–20）回西站！</div>
+            <div><strong>玩雾凇漂流的最优顺路版：</strong>西坡漂流就在星程酒店旁边 15–30 分钟车程（美团/抖音单票约 ¥90–140/人），一早漂完直接包车去雪岭、终点设在二道白河结束包车（谈价约 <strong>¥450–550</strong>），逛吃恩都里后坐 <strong>18:48 末班 T8158/G8158</strong> 回西站！</div>
           </div>
           <div class="timeline tabular">
             <div class="tl-item">
               <div class="tl-time">06:30 – 08:15</div>
               <div class="tl-axis"><div class="tl-dot"></div><div class="tl-line"></div></div>
               <div class="tl-content">
-                <div class="tl-title">星程出发 ➔ 西坡雾凇漂流（或顺路露水河碧泉河） <span class="badge badge-ice">07:00 黄金下水</span></div>
+                <div class="tl-title">星程出发 ➔ 西坡雾凇漂流（或顺路露水河碧泉河） <span class="badge badge-ice">07:00 下水 · ¥90–140/人</span></div>
                 <div class="tl-desc">
                   <ul>
                     <li><strong>天池水第一漂 / 原生态第一漂</strong>：距酒店仅 20–30 分钟，漂流约 40 分钟，店家提供防水服与防水袜。</li>
@@ -2045,19 +2187,19 @@
               </div>
             </div>
             <div class="tl-item">
-              <div class="tl-time">10:30 – 14:30</div>
+              <div class="tl-time">10:30 – 14:00</div>
               <div class="tl-axis"><div class="tl-dot sunset"></div><div class="tl-line"></div></div>
               <div class="tl-content highlight">
                 <div class="tl-title">玩转仙峰雪岭（摩托上山 + 驯鹿园 + 圣诞树 + 粉色木屋）</div>
-                <div class="tl-desc">14:30 下山乘车前往二道白河镇（约 1.5 小时）。</div>
+                <div class="tl-desc">务必 <strong>14:00 准时下山</strong>乘车前往二道白河镇（约 1.5 小时）。</div>
               </div>
             </div>
             <div class="tl-item">
-              <div class="tl-time">16:00 – 19:32</div>
+              <div class="tl-time">15:30 – 18:48</div>
               <div class="tl-axis"><div class="tl-dot danger"></div><div class="tl-line"></div></div>
               <div class="tl-content">
-                <div class="tl-title">二道白河结束包车 ➔ 逛恩都里云顶天宫 + 晚饭 ➔ 19:32 末班高铁返西站</div>
-                <div class="tl-desc">16:00 抵达恩都里结清包车费，看云顶天宫亮灯、吃延边烤肉，乘 <strong>19:32 G8160</strong> 于 19:51 回到长白山西站。</div>
+                <div class="tl-title">二道白河结束包车 ➔ 逛恩都里亮灯 + 早吃烤肉 ➔ 18:48 末班高铁返西站</div>
+                <div class="tl-desc">15:30 抵达恩都里结清包车费，看 16:00 云顶天宫亮灯、16:45 吃延边烤肉，18:10 打车进长白山站，乘 <strong>18:48 T8158/G8158</strong> 回到长白山西站。</div>
               </div>
             </div>
           </div>
@@ -2067,7 +2209,7 @@
         <div class="scenario-panel" id="d2-opt3">
           <div class="scenario-banner ice">
             <span>💰</span>
-            <div><strong>既要漂流又要 ¥300 北坡低价包车（合计约 ¥400–430）：</strong>适合愿意早上稍微紧凑一点衔接高铁的极致性价比党。</div>
+            <div><strong>既要漂流又要 ¥300 北坡低价包车（2人交通约 ¥430–500）：</strong>适合愿意早上紧凑衔接高铁的极致性价比党。</div>
           </div>
           <div class="timeline tabular">
             <div class="tl-item">
@@ -2083,7 +2225,7 @@
               <div class="tl-axis"><div class="tl-dot pine"></div><div class="tl-line"></div></div>
               <div class="tl-content">
                 <div class="tl-title">乘高铁 19 分钟抵长白山站 ➔ 换 ¥300 北坡包车往返雪岭</div>
-                <div class="tl-desc">出发前先在 12306 核对 12.31 早上 08:30–10:00 档是否有长白山西→长白山高铁；后续雪岭、二道白河及 19:32 末班高铁同方案1。</div>
+                <div class="tl-desc">出发前在 12306 核对 12.31 早上 08:30–10:00 档是否有长白山西→长白山高铁；后续雪岭（14:00撤）、二道白河及 <strong>18:48 末班高铁</strong>同方案1。</div>
               </div>
             </div>
           </div>
@@ -2097,7 +2239,7 @@
             <div class="day-num sunset tabular"><span>DAY 3</span><span>01.01</span></div>
             <div class="day-heading">
               <h3>周五（元旦）· 长白山西坡天池 &amp; “落日飞车” ➔ 晚班高铁赴沈阳</h3>
-              <p>已购门票 09:30–10:00 · 雪地摩托 11:30–12:30 · 早上 07:00 先看官方开关公告！</p>
+              <p>已购门票 09:30–10:00（<strong>白溪检票口</strong> ¥198）· 雪地摩托 11:30–12:30（¥218）· 07:00 先看官方公告！</p>
             </div>
           </div>
           <span class="badge badge-sunset">全行程高光日</span>
@@ -2126,11 +2268,17 @@
               </div>
             </div>
             <div class="tl-item">
-              <div class="tl-time">11:30 – 11:50</div>
+              <div class="tl-time">11:10 – 11:50</div>
               <div class="tl-axis"><div class="tl-dot danger"></div><div class="tl-line"></div></div>
               <div class="tl-content">
-                <div class="tl-title">步行 5–10 分钟到池西游客集散中心检票 <span class="badge badge-danger">绝不超过 12:15！</span></div>
-                <div class="tl-desc">冬季池西集散中心通常 <strong>12:30 停止检票</strong>，千万别卡死线！刷身份证过闸，乘摆渡车至西坡山门 → 换景区环保大巴（约 40 分钟）至<strong>粉雪谷</strong>。</div>
+                <div class="tl-title">星程酒店 ➔ 前往「白溪检票口」检票入园 <span class="badge badge-danger">别跑池西门！绝不过12:15</span></div>
+                <div class="tl-desc">
+                  <ul>
+                    <li><strong>你的 1.01 票从白溪检票！</strong>星程酒店在池西游客集散中心旁，去白溪车程约 <strong>15–20 分钟</strong>。</li>
+                    <li><strong>接驳方式二选一</strong>：① 提前在官方小程序/池西集散中心购买<strong>池西⇄白溪大巴（约 ¥10/人）</strong>，记得多留 20 分钟等车余量；② 直接<strong>打车去白溪检票口（约 ¥25–40/车）</strong>，随叫随走最省心！</li>
+                    <li>刷身份证在<strong>白溪检票口</strong>入园（冬季约 12:30 止检！），乘旅游班线至西坡山门 → 换景区环保大巴（约 40 分钟）至<strong>粉雪谷</strong>。</li>
+                  </ul>
+                </div>
               </div>
             </div>
             <div class="tl-item">
@@ -2161,8 +2309,8 @@
               <div class="tl-time">16:15 – 18:20</div>
               <div class="tl-axis"><div class="tl-dot pine"></div><div class="tl-line"></div></div>
               <div class="tl-content">
-                <div class="tl-title">返回池西集散中心 ➔ 酒店取行李吃热饭 ➔ 赴长白山西站</div>
-                <div class="tl-desc">约 17:15–17:30 回到酒店，拿行李在镇上快吃一碗热汤面/打包烤肉，18:20 打车 15 分钟赴高铁站。</div>
+                <div class="tl-title">返回白溪游客中心 ➔ 乘大巴/打车回星程取行李 ➔ 赴长白山西站</div>
+                <div class="tl-desc">从白溪下山坐接驳大巴或打车 15 分钟回星程酒店拿寄存的行李，在松江河镇快吃一碗热汤面/打包烤肉，18:20 打车 15 分钟赴长白山西站。</div>
               </div>
             </div>
             <div class="tl-item">
@@ -2184,11 +2332,11 @@
           </div>
           <div class="timeline tabular">
             <div class="tl-item">
-              <div class="tl-time">09:30 – 11:15</div>
+              <div class="tl-time">09:00 – 11:15</div>
               <div class="tl-axis"><div class="tl-dot"></div><div class="tl-line"></div></div>
               <div class="tl-content">
-                <div class="tl-title">准时 09:30 池西集散中心检票 ➔ 乘环保车至粉雪谷</div>
-                <div class="tl-desc">早鸟入园排队更少，约 11:00 左右抵达粉雪谷，刚好衔接 11:30–12:30 雪地摩托时段。</div>
+                <div class="tl-title">09:00 从星程乘大巴/打车赴「白溪检票口」➔ 09:30 准时检票</div>
+                <div class="tl-desc">提前预留 20–30 分钟去白溪检票口（坐约 ¥10 接驳大巴或打车 15 分钟），早鸟入园排队更少，约 11:00 左右抵达粉雪谷，刚好衔接 11:30–12:30 雪地摩托时段。</div>
               </div>
             </div>
             <div class="tl-item">
@@ -2439,26 +2587,26 @@
         <div class="compare-card recommended">
           <h4><span>🏆 怪坡国际滑雪场</span> <span class="badge badge-pine">纯新手首推</span></h4>
           <div class="compare-kv">
-            <div><span>北站打车耗时</span><strong>约 40–50 分钟 (¥60-80)</strong></div>
-            <div><span>线上门票(含雪具)</span><strong>日 ¥110-160 / 夜 ¥100-130</strong></div>
-            <div><span>1v2 正规教练</span><strong>约 ¥200–350 / 小时(总)</strong></div>
+            <div><span>北站打车耗时</span><strong>约 40–50 分钟 (¥60–80)</strong></div>
+            <div><span>线上门票(含雪具)</span><strong>约 ¥75–130（夜场¥85起）</strong></div>
+            <div><span>1v2 正规教练</span><strong>约 ¥400–700 / 组(2h)</strong></div>
             <div><span>核心优势</span><strong>单双板+教学区物理隔离</strong></div>
           </div>
           <p style="font-size:13.5px; color:var(--ink-secondary);">
-            纯新手学滑雪最怕被失控“鱼雷”撞飞！怪坡的 LTR 教学道与初级区<strong>分区极科学</strong>，坡度平缓循序渐进，夜场氛围好、雪具维护在线，最适合请 1v2 教练踏实入门。
+            纯新手学滑雪最怕被失控“鱼雷”撞飞！怪坡的 LTR 教学道与初级区<strong>分区极科学</strong>，坡度平缓循序渐进，门票在 ¥100 上下性价比极高，最适合请 1v2 教练踏实入门。
           </p>
         </div>
 
         <div class="compare-card">
           <h4><span>🥈 东北亚滑雪场</span> <span class="badge badge-ice">风景/夜场顶配</span></h4>
           <div class="compare-kv">
-            <div><span>北站打车耗时</span><strong>约 45–55 分钟 (¥70-90)</strong></div>
-            <div><span>线上门票(含雪具)</span><strong>日 ¥150-180 / 夜 ¥100-130</strong></div>
-            <div><span>1v2 正规教练</span><strong>约 ¥220–380 / 小时(总)</strong></div>
+            <div><span>北站打车耗时</span><strong>约 45–55 分钟 (¥70–90)</strong></div>
+            <div><span>线上门票(含雪具)</span><strong>不含缆车 ¥105–125<br/>含缆车 ¥145–175</strong></div>
+            <div><span>1v2 正规教练</span><strong>约 ¥450–700 / 组(2h)</strong></div>
             <div><span>核心优势</span><strong>国家森林公园 · 专业灯光夜场</strong></div>
           </div>
           <p style="font-size:13.5px; color:var(--ink-secondary);">
-            沈阳规模最大、森林雪景最出片、拥有 6 人高速缆车和专业级灯光夜场。粉水晶/黄水晶初级道宽阔好看；唯一小缺点是路程略远几分钟、日场略贵，但<strong>夜场性价比超高</strong>！
+            沈阳规模最大、森林雪景最出片！纯新手在初级道练魔毯<strong>买不含缆车票即可（夜场约 ¥105 / 日场 ¥125）</strong>，专业灯光夜场拍照极佳。
           </p>
         </div>
 
@@ -2466,12 +2614,12 @@
           <h4><span>🥉 棋盘山滑雪场</span> <span class="badge badge-slate">仅推荐戏雪亲子</span></h4>
           <div class="compare-kv">
             <div><span>北站打车耗时</span><strong>约 35–45 分钟 (168路直达)</strong></div>
-            <div><span>线上门票(含雪具)</span><strong>约 ¥60–120</strong></div>
-            <div><span>1v2 正规教练</span><strong>约 ¥200–300 / 小时(总)</strong></div>
+            <div><span>线上门票(含雪具)</span><strong>约 ¥100 上下</strong></div>
+            <div><span>1v2 正规教练</span><strong>约 ¥400–650 / 组(2h)</strong></div>
             <div><span>劝退点</span><strong>雪道短 · 元旦极其拥挤</strong></div>
           </div>
           <p style="font-size:13.5px; color:var(--ink-secondary);">
-            离市区最近最便宜，旁边有棋盘山冰雪大世界适合带娃玩雪圈。但对你们两个想请 1v2 教练认真学滑雪的情侣来说，元旦人挤人、雪道偏短，体验明显不如怪坡与东北亚。
+            离市区最近、旁边有棋盘山冰雪大世界适合带娃玩雪圈。但对你们两个想请 1v2 教练认真学滑雪的情侣来说，元旦人挤人、雪道偏短，体验明显不如怪坡与东北亚。
           </p>
         </div>
       </div>
@@ -2589,13 +2737,13 @@
           </div>
           <div class="progress-bar"><div class="progress-fill" id="todoBar"></div></div>
           <div id="todoList">
-            <label class="check-item"><input type="checkbox" data-key="t1"/><div class="check-text"><strong>立刻优化 12.30 G139 候补</strong><span class="check-sub">加选“沈阳北→长白山”买长乘短、一等座与接受新增列车；同步查 12.31 头班 G8151 余票</span></div></label>
-            <label class="check-item"><input type="checkbox" data-key="t2"/><div class="check-text"><strong>12.26 预约 1.02 沈阳故宫 &amp; 大帅府门票</strong><span class="check-sub">提前 7 天开放元旦假期预约，官方公众号先锁票（未核销可退）</span></div></label>
-            <label class="check-item"><input type="checkbox" data-key="t3"/><div class="check-text"><strong>电询长白山景区核实 1.01 摩托票口径</strong><span class="check-sub">拨 400-000-6789 确认 11:30–12:30 雪地摩托能否晚进追落日，或刷 13:00–14:00 退票</span></div></label>
+            <label class="check-item"><input type="checkbox" data-key="t1"/><div class="check-text"><strong>优化 12.30 G139 候补 &amp; 备好 12.31 备选车次</strong><span class="check-sub">G139 买长乘短到长白山站 ¥241（比西站 ¥204 多 ¥37）；若候补不到，锁 12.31 09:27 T8135/G8135</span></div></label>
+            <label class="check-item"><input type="checkbox" data-key="t2"/><div class="check-text"><strong>12.26 预约 1.02 沈阳故宫（¥50）&amp; 大帅府（¥50）门票</strong><span class="check-sub">提前 7 天开放元旦假期预约，官方公众号先锁票（未核销可退）</span></div></label>
+            <label class="check-item"><input type="checkbox" data-key="t3"/><div class="check-text"><strong>核实 1.01 白溪检票接驳大巴 + 摩托票晚进规则</strong><span class="check-sub">① 确认池西→白溪官方约 ¥10 大巴发车时刻（或直接打车）；② 拨 400-000-6789 核实 11:30 摩托能否晚进追落日</span></div></label>
             <label class="check-item"><input type="checkbox" data-key="t4"/><div class="check-text"><strong>（可选）12.26 18:00 抢 1.02 长白山保底票</strong><span class="check-sub">官方小程序放 1.02 票，可考虑抢北坡或西坡作保险（先看清退票规则）</span></div></label>
-            <label class="check-item"><input type="checkbox" data-key="t5"/><div class="check-text"><strong>核对两家酒店每晚免费取消截止点 + 设闹钟</strong><span class="check-sub">尤其 12.30 晚与 1.01 重叠晚；顺便问星程前台有无免费接送站</span></div></label>
-            <label class="check-item"><input type="checkbox" data-key="t6"/><div class="check-text"><strong>提前锁 1.01 晚回沈阳高铁 &amp; 12.31 区间高铁</strong><span class="check-sub">G8158 (19:01) 或 G8160 (19:53)，以及 12.31 晚 19:32 长白山→长白山西 G8160</span></div></label>
-            <label class="check-item"><input type="checkbox" data-key="t7"/><div class="check-text"><strong>敲定雪岭包车师傅 + 订沈阳滑雪票/1v2教练</strong><span class="check-sub">明确包车起终点价格；在官方小程序/美团订好怪坡或东北亚门票与正规教练</span></div></label>
+            <label class="check-item"><input type="checkbox" data-key="t5"/><div class="check-text"><strong>盯紧两家酒店免费取消截止时间 + 贵即赔降价提醒</strong><span class="check-sub">1.01 重叠房：星程 ¥484.05 vs 美仑 ¥413.67，定好闹钟别忘退多余那一晚；顺便问星程有无接站</span></div></label>
+            <label class="check-item"><input type="checkbox" data-key="t6"/><div class="check-text"><strong>提前锁 12.31 18:48 末班 T8158 &amp; 1.01 晚回沈阳高铁</strong><span class="check-sub">12.31 长白山→西站末班 18:48 T8158/G8158；1.01 晚长白山西→沈阳北 G8158(19:01) / G8160(19:53)</span></div></label>
+            <label class="check-item"><input type="checkbox" data-key="t7"/><div class="check-text"><strong>敲定雪岭包车师傅 + 订沈阳滑雪票/1v2教练</strong><span class="check-sub">北站往返雪岭 ¥300 最省；怪坡/东北亚线上票约 ¥100 上下 + 正规 1v2 教练 ¥400–700/组</span></div></label>
           </div>
         </div>
 
@@ -2619,19 +2767,22 @@
         </div>
       </div>
 
-      <!-- Budget -->
+      <!-- Budget (Full Real Cost Breakdown) -->
       <div class="budget-summary tabular">
         <div class="budget-box primary">
-          <div class="budget-label">预估人均总花销（不含机票 &amp; 已订酒店）</div>
-          <div class="budget-val">¥2,150 – ¥3,050</div>
+          <div class="budget-label">全程双人总预算（含机票+实住4晚酒店+全玩乐吃行）</div>
+          <div class="budget-val">¥8,765 – ¥10,875</div>
+          <div style="font-size:12px; opacity:0.82; margin-top:4px;">人均约 ¥4,380 – ¥5,440（含所有大交通与住宿）</div>
         </div>
         <div class="budget-box">
-          <div class="budget-label">两人合计预估（不含大交通机票与住宿）</div>
-          <div class="budget-val" style="color:var(--ice);">¥4,300 – ¥6,100</div>
+          <div class="budget-label">已锁定固定支出（双人合计）</div>
+          <div class="budget-val" style="color:var(--ice);">¥5,345</div>
+          <div style="font-size:12px; color:var(--ink-muted); margin-top:4px;">机票 ¥3,140 + 实住4晚酒店 ¥1,373 + 西坡已购票 ¥832</div>
         </div>
         <div class="budget-box">
-          <div class="budget-label">高铁+包车优化后预计直接省下</div>
-          <div class="budget-val" style="color:var(--pine);">约 ¥250 – ¥350</div>
+          <div class="budget-label">剩余待花浮动预算（双人合计）</div>
+          <div class="budget-val" style="color:var(--pine);">¥3,420 – ¥5,530</div>
+          <div style="font-size:12px; color:var(--ink-muted); margin-top:4px;">高铁 + 包车 + 雪岭/漂流 + 沈阳滑雪教练 + 吃行</div>
         </div>
       </div>
 
@@ -2640,35 +2791,53 @@
           <thead>
             <tr>
               <th>消费大类</th>
-              <th>人均预估</th>
-              <th>明细说明</th>
+              <th>双人总计（实付/预估）</th>
+              <th>人均参考</th>
+              <th>精确明细说明</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td data-label="消费大类"><strong>高铁交通</strong></td>
-              <td data-label="人均预估">¥280 – ¥350</td>
-              <td data-label="明细说明">沈阳北⇄长白山西往返高铁 + 长白山西⇄长白山站区间高铁</td>
+              <td data-label="消费大类"><strong>✈️ 往返机票</strong> <span class="badge badge-pine">已锁定</span></td>
+              <td data-label="双人总计"><strong>¥3,140</strong></td>
+              <td data-label="人均参考">你 ¥1,460 / 女友 ¥1,680</td>
+              <td data-label="精确明细说明">武汉⇄沈阳 ¥1,460 + 上海⇄沈阳 ¥1,680</td>
             </tr>
             <tr>
-              <td data-label="消费大类"><strong>长白山西坡景区</strong></td>
-              <td data-label="人均预估">约 ¥427</td>
-              <td data-label="明细说明">已购 1.01 门票+环保车+摆渡车（¥209）+ 往返雪地摩托（¥218）</td>
+              <td data-label="消费大类"><strong>🏨 实住 4 晚酒店</strong> <span class="badge badge-pine">已锁定</span></td>
+              <td data-label="双人总计"><strong>¥1,373.16</strong><br/><span style="font-size:11.5px; color:var(--ink-muted);">留守版 ¥1,443.54</span></td>
+              <td data-label="人均参考">¥687<br/><span style="font-size:11.5px; color:var(--ink-muted);">留守版 ¥722</span></td>
+              <td data-label="精确明细说明">主线（退星程1.01晚 ¥484.05）：星程 12.30(¥249.45) + 12.31(¥343.29) + 美仑 1.01(¥413.67) + 1.02(¥366.75)。留守长白山多花 ¥70.38。</td>
             </tr>
             <tr>
-              <td data-label="消费大类"><strong>仙峰雪岭 + 包车 +（可选漂流）</strong></td>
-              <td data-label="人均预估">¥450 – ¥850</td>
-              <td data-label="明细说明">雪岭门票及摩托/爬犁/驯鹿（¥300–450）+ 包车平摊（¥150–250）+ 漂流（¥0–180）</td>
+              <td data-label="消费大类"><strong>🚄 往返 &amp; 区间高铁</strong></td>
+              <td data-label="双人总计">¥900 – ¥1,050</td>
+              <td data-label="人均参考">¥450 – ¥525</td>
+              <td data-label="精确明细说明">沈阳⇄长白山西往返单人 ¥410–450（如 12.30 买长乘短到北站 ¥241）+ 长白山西⇄长白山站区间高铁约 ¥40–74/人</td>
             </tr>
             <tr>
-              <td data-label="消费大类"><strong>沈阳滑雪 + 1v2教练 + 地标门票</strong></td>
-              <td data-label="人均预估">¥500 – ¥650</td>
-              <td data-label="明细说明">怪坡/东北亚夜场或日场票 + 2h 1v2 教练平摊 + 租装备 + 故宫(¥50) + 帅府(¥48)</td>
+              <td data-label="消费大类"><strong>🏔️ 长白山西坡景区</strong> <span class="badge badge-pine">主票已购</span></td>
+              <td data-label="双人总计">¥852 – ¥872</td>
+              <td data-label="人均参考">¥426 – ¥436</td>
+              <td data-label="精确明细说明">景区门票（白溪检票）¥198×2 + 雪地摩托 ¥218×2 + 池西⇄白溪大巴（约 ¥10×2）或打车</td>
             </tr>
             <tr>
-              <td data-label="消费大类"><strong>餐饮 + 市内打车 / 地铁</strong></td>
-              <td data-label="人均预估">¥500 – ¥750</td>
-              <td data-label="明细说明">松江河铁锅炖、二道白河延边烤肉、沈阳老四季鸡架、西塔泥炉烤肉及往返打车/地铁</td>
+              <td data-label="消费大类"><strong>🦌 雪岭 + 包车 +（可选漂流）</strong></td>
+              <td data-label="双人总计">¥540 – ¥1,500</td>
+              <td data-label="人均参考">¥270 – ¥750</td>
+              <td data-label="精确明细说明">包车整车 ¥300–600（二道白河往返最省 ¥300）；雪岭门票及摩托/爬犁/驯鹿（¥120–400/人）；西坡雾凇漂流约 ¥90–140/人（选玩）</td>
+            </tr>
+            <tr>
+              <td data-label="消费大类"><strong>⛷️ 沈阳滑雪 + 1v2教练 + 景点</strong></td>
+              <td data-label="双人总计">¥960 – ¥1,440</td>
+              <td data-label="人均参考">¥480 – ¥720</td>
+              <td data-label="精确明细说明">雪场线上票（怪坡/东北亚/棋盘山均在 ¥100 上下）×2 + 1v2 教练整组 ¥400–700 + 租装备约 ¥160–240 + 故宫(¥50×2) + 大帅府(¥50×2)</td>
+            </tr>
+            <tr>
+              <td data-label="消费大类"><strong>🍖 5 天餐饮 + 市内打车/地铁</strong></td>
+              <td data-label="双人总计">¥1,000 – ¥1,500</td>
+              <td data-label="人均参考">¥500 – ¥750</td>
+              <td data-label="精确明细说明">松江河铁锅炖、二道白河延边烤肉、沈阳老四季鸡架、西塔泥炉烤肉、中街小吃及往返打车/地铁</td>
             </tr>
           </tbody>
         </table>
@@ -2691,12 +2860,12 @@
       cbs_hotel: {
         lat: 42.1815, lng: 127.5135, dir: 'right', focusZoom: 13,
         emoji: '🏨', shortLabel: '星程/池西', color: '#D9532F',
-        badge: '已预订大本营', badgeClass: 'badge-sunset',
-        name: '星程酒店（长白山西景区游客中心店）',
-        sub: '白山市抚松县池西区 · 天池大路与锦江大街交汇处',
-        stat1Label: '距池西游客集散中心', stat1Val: '步行 5–10 分钟',
+        badge: '已预订 · 套房', badgeClass: 'badge-sunset',
+        name: '星程长白山西景区游客中心酒店',
+        sub: '12.30晚 ¥249.45 · 12.31晚 ¥343.29 · 1.01晚 ¥484.05（贵即赔）',
+        stat1Label: '距白溪检票口(1.01)', stat1Val: '车程 15–20 分钟',
         stat2Label: '距长白山西站', stat2Val: '打车 10–15 分钟',
-        tips: '位置极佳！去西坡坐景区摆渡车下楼走几分钟就到；周边松江河镇吃铁锅炖、朝鲜族烤肉价格亲民。出发前致电前台确认有无免费接送站，并牢记 12.30 与 1.01 晚的免费取消截止时间。',
+        tips: '位置便利、周边松江河镇吃饭实惠！注意你 1.01 的门票是从【白溪检票口】进，不在楼下池西门，可买约 ¥10/人接驳大巴或直接打车 15 分钟去白溪。1.01 若回沈阳记得退掉 ¥484.05 那晚！',
         amapQuery: '星程酒店(长白山西景区游客中心店)'
       },
       cbs_west_station: {
@@ -2704,32 +2873,43 @@
         emoji: '🚄', shortLabel: '长白山西站', color: '#1B5EAB',
         badge: '沈白高铁西坡门户', badgeClass: 'badge-ice',
         name: '长白山西站（原松江河站）',
-        sub: '沈白高铁直达沈阳北 & 19分钟直通长白山站',
-        stat1Label: '沈阳北 ⇄ 长白山西', stat1Val: '约 1h39m – 1h50m',
-        stat2Label: '长白山西 ⇄ 长白山站', stat2Val: '19分钟 · ¥13–20',
-        tips: '重点车次：12.30 沈阳北→西站 G139 (17:27→19:06)；1.01 西站→沈阳北 G8158 (19:01→20:51) / 末班 G8160 (19:53→21:42)。',
+        sub: '沈阳北⇄西站单人往返约 ¥410–450（约 1h39m）',
+        stat1Label: '12.30 G139 候补', stat1Val: '西站 ¥204 / 北站 ¥241',
+        stat2Label: '12.31 回西末班车', stat2Val: '18:48 T8158/G8158',
+        tips: '12.30 G139 多买一站到长白山站票价从 ¥204 涨至 ¥241（+¥37）。若候补不到不坐绿皮，12.31 常态坐 09:27 T8135/G8135 从容出发！',
         amapQuery: '长白山西站'
       },
+      cbs_baixi: {
+        lat: 42.0620, lng: 127.6480, dir: 'bottom', focusZoom: 12,
+        emoji: '🚌', shortLabel: '白溪检票口(1.01)', color: '#EA580C',
+        badge: '1.01 实际检票入园口！', badgeClass: 'badge-danger',
+        name: '长白山西景区 · 白溪游客中心（白溪检票口）',
+        sub: '已购 1.01 门票 ¥198/人 的指定检票乘车点（别跑错去池西门！）',
+        stat1Label: '从星程酒店前往', stat1Val: '约¥10大巴 或 打车15–20分',
+        stat2Label: '冬季最晚止检', stat2Val: '约 12:30（绝不压线）',
+        tips: '你的 1.01 西景区门票必须来这里刷身份证入园！从星程酒店（池西集散中心）可提前在官方小程序/集散中心买池西→白溪接驳大巴（约 ¥10/人），或直接打车 ¥25–40/车最省时间。',
+        amapQuery: '长白山西景区白溪游客中心'
+      },
       cbs_tianchi: {
-        lat: 42.0045, lng: 128.0420, navLat: 42.1815, navLng: 127.5135, dir: 'bottom', focusZoom: 11,
+        lat: 42.0045, lng: 128.0420, navLat: 42.0620, navLng: 127.6480, dir: 'bottom', focusZoom: 11,
         emoji: '🌋', shortLabel: '西坡天池', color: '#2563EB',
         badge: '1.01 核心高光', badgeClass: 'badge-sunset',
         name: '长白山西坡天池 & 粉雪谷落日飞车',
-        sub: '地图标注为主峰火山口；导航默认导至“池西游客集散中心”乘车上山',
-        stat1Label: '冬季最晚止检', stat1Val: '约 12:30（切勿压线）',
+        sub: '地图标注为主峰火山口；导航默认导至【白溪检票口】入园',
+        stat1Label: '已购门票 + 摩托', stat1Val: '¥198 + ¥218 = ¥416/人',
         stat2Label: '落日飞车黄金时段', stat2Val: '15:30 – 16:00 下山',
-        tips: '已购 9:30–10:00 门票 + 11:30–12:30 雪地摩托。大门票“可晚不能早”，摩托票请提前电询景区是否可晚进！天池关闭 = 摩托同步停运（未检票官方全退）。社会车辆不可直上主峰，下方导航键已自动定位到池西集散中心！',
-        amapQuery: '长白山西景区游客集散中心(上天池起点)'
+        tips: '已购 9:30–10:00 门票（白溪检票）+ 11:30–12:30 雪地摩托。大门票“可晚不能早”，摩托票请提前电询景区是否可晚进！天池关闭 = 摩托同步停运（未检票官方全退）。社会车辆不可直上主峰，下方导航键已自动定位到白溪游客中心！',
+        amapQuery: '长白山西景区白溪游客中心'
       },
       cbs_west_raft: {
-        lat: 42.1050, lng: 127.4993, dir: 'right', focusZoom: 12,
+        lat: 42.1050, lng: 127.4993, dir: 'left', focusZoom: 12,
         emoji: '🛶', shortLabel: '西坡漂流/万达', color: '#0891B2',
         badge: '西坡漂流 & 天池关闭平替', badgeClass: 'badge-ice',
         name: '西坡雾凇漂流 · 万达/华美胜地度假区',
         sub: '距星程酒店仅 15–30 分钟车程',
-        stat1Label: '雾凇漂流黄金时间', stat1Val: '07:00 – 08:00 下水',
-        stat2Label: '主要点位', stat2Val: '天池水 / 原生态第一漂',
-        tips: '如果 12.31 想玩雾凇漂流，选西坡本地漂流最顺路（不用凌晨赶高铁）；若 1.01 天池封闭，直接打车 20 分钟去万达或华美胜地滑半天粉雪、玩林海摩托平替或泡汉拿山温泉！',
+        stat1Label: '雾凇漂流参考价', stat1Val: '美团/抖音约 ¥90–140/人',
+        stat2Label: '黄金下水时间', stat2Val: '07:00 – 08:00 下水',
+        tips: '西坡漂流（天池水/原生态第一漂）距星程很近；若 1.01 天池封闭，直接打车 20 分钟去万达或华美胜地滑半天粉雪、玩林海摩托平替或泡汉拿山温泉！',
         amapQuery: '长白山万达国际度假区'
       },
       cbs_lushuihe: {
@@ -2749,9 +2929,9 @@
         badge: '北坡小镇 · 跨年夜景', badgeClass: 'badge-pine',
         name: '长白山站 / 二道白河镇 · 恩都里街区',
         sub: '延边安图县池北区 · 免费巨型云顶天宫雪雕',
-        stat1Label: '回西站末班高铁', stat1Val: 'G8160 · 19:32 发车！',
+        stat1Label: '12.31 回西末班车', stat1Val: '18:48 T8158/G8158！',
         stat2Label: '恩都里亮灯 & 烟花', stat2Val: '16:00 亮灯 / 18:58 烟花',
-        tips: '从这里出发包车去雪岭只需 ¥300 往返！下午 16:00 逛完雪岭回到镇上，正好打卡《盗墓笔记》云顶天宫青铜门雪雕亮灯 + 云顶市集 + 吃正宗延边烤肉。务必卡准 19:32 末班高铁返西站！',
+        tips: '从这里出发包车往返雪岭只需 ¥300（最省钱）！15:30 回到恩都里看 16:00 蓝调亮灯+早吃烤肉，18:10 出发稳赶 18:48 末班高铁（注意：赶高铁就看不了 18:58 烟花，想看烟花可改打车回松江河）。',
         amapQuery: '长白山站'
       },
       cbs_xueling: {
@@ -2760,9 +2940,9 @@
         badge: '12.31 核心童话秘境', badgeClass: 'badge-gold',
         name: '仙峰雪岭景区（老里克湖 / 仙峰国家森林公园）',
         sub: '二道白河往延吉方向 · 车程约 1.5 小时（距西坡约 2.5h）',
-        stat1Label: '营业 / 止检时间', stat1Val: '08:00–16:00 (15:00止检)',
+        stat1Label: '营业 / 建议撤离', stat1Val: '08:00–16:00 (14:00下山)',
         stat2Label: '推荐玩法', stat2Val: '摩托上山 + 徒步/爬犁下',
-        tips: '核心三点：C点山顶驯鹿园（买苔藓 ¥30 喂鹿）→ B点圣诞树广场（巨型雪松林）→ A点粉色木屋森林小酒馆（烤肠泡面）。建议 10:00 入园、14:15–14:30 下山赴二道白河！',
+        tips: '核心三点：C点山顶驯鹿园（买苔藓 ¥30 喂鹿）→ B点圣诞树广场（巨型雪松林）→ A点粉色木屋森林小酒馆（烤肠泡面）。为赶 18:48 末班高铁，建议 14:00 准时下山赴二道白河！',
         amapQuery: '长白山仙峰雪岭景区'
       }
     };
@@ -2807,9 +2987,9 @@
         badge: '民国建筑 + 老城烟火', badgeClass: 'badge-gold',
         name: '张学良旧居（大帅府）· 中街 · 小南教堂',
         sub: '紧邻沈阳故宫，步行串联最轻松',
-        stat1Label: '大帅府止检时间', stat1Val: '09:00–16:30 (16:00止检)',
+        stat1Label: '大帅府止检 / 票价', stat1Val: '16:00止检 · ¥50/人',
         stat2Label: '周边必吃', stat2Val: '老四季鸡架 / 中街大果',
-        tips: '出故宫逛中街吃老四季鸡汤抻面+煮/熏鸡架，下午逛大帅府+赵一荻故居（门票约 ¥48），顺路去附近网红哥特式小南天主教堂拍外景大片。',
+        tips: '出故宫逛中街吃老四季鸡汤抻面+煮/熏鸡架，下午逛大帅府+赵一荻故居（通票 ¥50），顺路去附近网红哥特式小南天主教堂拍外景大片。',
         amapQuery: '张学良旧居陈列馆'
       },
       sy_xita: {
@@ -2829,7 +3009,7 @@
         badge: '🏆 纯新手 1v2 首推', badgeClass: 'badge-pine',
         name: '沈阳怪坡国际滑雪场',
         sub: '沈北新区怪坡风景区内 · 北站打车 40–50 分钟',
-        stat1Label: '夜场 / 日场参考价', stat1Val: '夜 ¥100–130<br/>日 ¥110–160',
+        stat1Label: '线上门票(含雪具)', stat1Val: '约 ¥75–130<br/>1v2教练 ¥400–700/组',
         stat2Label: '新手友好度', stat2Val: '⭐⭐⭐⭐⭐（物理隔离）',
         tips: '单双板与教学道物理分区隔离，最不怕被新手撞！夜场（17:00–21:00）元旦人少价低灯光酷，强烈推荐配 2 小时正规 1v2 双板教练。',
         amapQuery: '沈阳怪坡国际滑雪场'
@@ -2840,9 +3020,9 @@
         badge: '🥈 森林风景 / 夜场顶配', badgeClass: 'badge-ice',
         name: '沈阳东北亚滑雪场',
         sub: '沈北新区沈阳国家森林公园内 · 北站打车 45–55 分钟',
-        stat1Label: '夜场 / 日场参考价', stat1Val: '夜 ¥100–130<br/>日 ¥150–180',
+        stat1Label: '线上门票(含雪具)', stat1Val: '无缆车 ¥105–125<br/>含缆车 ¥145–175',
         stat2Label: '最大亮点', stat2Val: '规模最大 · 森林雪景+缆车',
-        tips: '硬件与雪质在沈阳名列前茅，初级道宽阔、专业灯光夜场拍照极佳。若追求大气雪景和夜滑体验，东北亚与怪坡二选一都绝不会后悔！',
+        tips: '硬件与雪质在沈阳名列前茅，纯新手练初级道魔毯买不含缆车票即可（夜场 ¥105 / 日场 ¥125），专业灯光夜场拍照极佳！',
         amapQuery: '沈阳东北亚滑雪场'
       },
       sy_qipanshan: {
@@ -2851,7 +3031,7 @@
         badge: '🥉 近郊合家欢备选', badgeClass: 'badge-slate',
         name: '沈阳棋盘山滑雪场（冰雪大世界）',
         sub: '浑南区棋盘山秀湖畔 · 北站打车 35–45 分钟',
-        stat1Label: '参考门票（含雪具）', stat1Val: '¥60 – ¥120（最便宜）',
+        stat1Label: '线上门票(含雪具)', stat1Val: '约 ¥100 上下',
         stat2Label: '本次行程建议', stat2Val: '元旦人多道短，不如前两家',
         tips: '离市区最近且 168 路公交直达，适合亲子戏雪玩冰滑梯；但元旦假期雪道很拥挤、长度偏短，请 1v2 教练学滑雪体验不如怪坡和东北亚。',
         amapQuery: '沈阳棋盘山滑雪场'
@@ -3129,7 +3309,7 @@
           groups: ['plan1', 'plan2'],
           color: '#1B5EAB',
           dash: '9 7',
-          tooltip: '🚄 沈白高铁：长白山西站 ⇄ 长白山站（19分钟 · ¥13-20）',
+          tooltip: '🚄 沈白高铁：长白山西站 ⇄ 长白山站（19分钟 · 12.31末班18:48 T8158）',
           coords: [[42.1875, 127.4821], [42.3400, 127.8100], [42.4628, 128.1368]]
         },
         {
@@ -3144,7 +3324,7 @@
           groups: ['plan2'],
           color: '#D9532F',
           dash: '6 5',
-          tooltip: '🚗 方案2单程包车：西坡→漂流→露水河→雪岭→二道白河（约¥450-550）',
+          tooltip: '🚗 方案2单程包车：西坡→漂流→露水河→雪岭→二道白河（约¥450–550）',
           coords: [
             [42.1815, 127.5135],
             [42.1050, 127.4993],
@@ -3157,8 +3337,8 @@
           id: 'west_tianchi',
           groups: ['west'],
           color: '#EA580C',
-          tooltip: '🏍️ 1.01 西坡动线：星程酒店 → 池西集散中心 → 粉雪谷 ⇌ 天池主峰（雪地摩托13km）',
-          coords: [[42.1815, 127.5135], [42.0600, 127.7600], [42.0045, 128.0420]]
+          tooltip: '🏍️ 1.01 动线：星程酒店 → 白溪检票口(大巴¥10/打车15分) → 粉雪谷 ⇌ 天池主峰',
+          coords: [[42.1815, 127.5135], [42.0620, 127.6480], [42.0045, 128.0420]]
         }
       ]
     });
